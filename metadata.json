@@ -1,0 +1,6 @@
+{
+  "name": "冬夜星云圣诞树 — 手势控制3D粒子与照片云",
+  "description": "结合 Three.js 实时粒子着色器与 MediaPipe Hands 手势识别的交互式3D圣诞树与记忆照片云应用。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
